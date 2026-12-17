@@ -1,22 +1,10 @@
 {
   "tokens": [
-    "9121128472:AAGI2OafOorRKMetnc6m1-164ybpjapkb0g",
-    "9026695920",
-    "9026695920:AAHucb1vuBym5HI1kXswEoLlgE7qJx9-uOU",
-    "9202824530:AAFcTSjrQypw9EcyAROorhdNIEV7-1ASlYk",
-    "8713094330:AAEodTobD4iaJXpc-0JKUhiEAIIO05_Mu94",
-    "9184495319",
-    "9184495319:AAF4DhdTIHsQp6WhfdtY0Wv2zZrqynlRLTM",
-    "9192996675",
-    "9230200039",
-    "8695432799",
-    "9057885822",
-    "9114252725",
-    "9161080175",
-    "9206302929",
-    "9167850502",
-    "8601442664",
-    "9263310749",
-    "9232792742"
+    {
+      "userId": "1888559016",
+      "botId": "9059026050",
+      "title": "creator",
+      "createdAt": "2026-12-17T17:56:27.689Z"
+    }
   ]
 }
